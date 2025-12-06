@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Image → Story UI</title>
+    <style>
+      body { font-family: Arial, Helvetica, sans-serif; margin: 2rem; }
+      .container { max-width: 720px; margin: auto; }
+      textarea { width: 100%; height: 200px; }
+      img { max-width: 100%; margin-top: 1rem; }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Image → Story (MVP)</h1>
+      <p>Choose an image and click <strong>Analyze</strong>. The backend will return labels and a generated story.</p>
+
+      <input id="fileInput" type="file" accept="image/*" />
+      <button id="analyzeBtn">Analyze</button>
+
+      <div id="status" style="margin-top:1rem;color:#555"></div>
+
+      <h3>Preview</h3>
+      <img id="preview" alt="preview" />
+
+      <h3>Result</h3>
+      <div><strong>Labels:</strong> <span id="labels"></span></div>
+      <h4>Story / Output</h4>
+      <textarea id="story" readonly></textarea>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

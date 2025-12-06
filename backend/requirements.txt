@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+google-cloud-vision
+google-cloud-aiplatform
+python-multipart
+aiohttp
